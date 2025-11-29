@@ -1,0 +1,258 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+  overflow-x: hidden;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #005fc9;
+}
+.navbar {
+  padding-top: 0.1rem !important;
+  padding-bottom: 0.1rem !important;
+  border-bottom: 2px solid;
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #ffffff !important;
+  padding-left: 12px;
+  padding-right: 12px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd !important;
+  transform: scale(1.05);
+}
+
+.navbar .btn {
+  font-size: 0.75rem;
+  border-radius: 4px;
+}
+/* .hero-section {
+  background: url('banner.png') center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+.hero-section {
+  height: 100vh;
+  position: relative; 
+  overflow: hidden; 
+}
+.hero-section .hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: cover; 
+  z-index: -2; 
+}
+
+.hero-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  z-index: -1; 
+}
+.hero-section .position-relative {
+  z-index: 1; 
+}
+.studio {
+    max-width: 100%; 
+    height: auto; 
+    display: block;
+    margin: auto; 
+}
+/* .hero-section .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+} */
+.about-section h2 {
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.about-section p {
+  font-size: 1rem;
+  color: #666;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.service-box {
+  background-color: #111;
+  padding: 40px 50px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.service-box:hover {
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+}
+
+.service-box h3 {
+  background-color: #D9D9D9;
+  color: #000;
+  padding: 12px 16px;
+  font-size: 1.4em;
+  font-weight: 600;
+  border-radius: 4px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.service-box ul {
+  list-style: none;
+  padding-left: 0;
+  line-height: 1.9em;
+}
+
+.service-box ul li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 1em;
+  color: white;
+  margin-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+.service-box ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: white;
+  font-weight: bold;
+}
+
+.service-box ul li:hover {
+  color: #00aaff;
+}
+.clients-logo {
+    display: flex;
+    gap: 85px;
+    justify-content: center;
+}
+.note {
+  text-align: center;
+  font-size: 0.95em;
+  color: #aaa;
+  margin-top: 35px;
+  text-decoration: underline
+}
+
+.note a {
+  color: #00aaff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.note a:hover {
+  text-decoration: underline;
+  color: #33c1ff;
+}
+
+footer {
+  border-top: 1px solid #333;
+}
+
+.social-icons a:hover {
+  color: #00ff99;
+}
+@media (max-width: 992px) {
+  .about-section .container {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .about-text {
+    margin-bottom: 25px;
+  }
+
+  .hero-section {
+    height: 60vh;
+  }
+
+  .service-box {
+    padding: 30px 25px;
+  }
+
+  .navbar-brand span {
+    font-size: 0.55rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .clients-logo {
+    display: flex;
+    gap: 10px !important;
+    justify-content: center;
+}
+.clients-logo img{
+      max-width: 150px;
+}
+  .navbar-brand img {
+    width: 35px;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .hero-section {
+    height: 80vh;
+  }
+.navbar .btn {
+    margin-bottom: 23px;
+    margin-top: 5px;
+}
+  .about-section h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .about-section p {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .service-box {
+    padding: 25px 20px;
+    margin: 20px;
+  }
+
+  .service-box h3 {
+    font-size: 1.2em;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}
